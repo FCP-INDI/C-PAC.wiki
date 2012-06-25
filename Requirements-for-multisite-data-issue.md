@@ -6,4 +6,4 @@ Here are few example of data organisation structure that we have seen so far
 
 ``site -> subjects -> session_1 -> anat_1 ->anat.nii.gz, Rest_1 ->rest.nii.gz``
 ``site -> subjects -> session_1 -> anat_1 ->anat.nni.gz, rest_1 ->rest.nii.gz, rest_2 -> rest2.nii.gz``
-``site -> session_1 -> subjects -> anat-> anat.nii.gz, func-> rest.nii.gz , session_2 -> subjects -> anat-> anat.nii.gz, func-> rest.nii.gz, _**session_3 **_->subjects -> anat-> anat.nii.gz, func-> rest.nii.gz``
+``site -> session_1 -> subjects -> anat-> anat.nii.gz, func-> rest.nii.gz , session_2 -> subjects -> anat-> anat.nii.gz, func-> rest.nii.gz, _session_3_ ->subjects -> anat-> anat.nii.gz, func-> rest.nii.gz``
