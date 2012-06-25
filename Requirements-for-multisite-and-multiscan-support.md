@@ -20,10 +20,14 @@ Example
 
 For the following structure
 
-Multisite = True
-
 site-> nyu-> sub01-> session_1->rest_1->rest.nii.gz
 (site_name/subject_name/session_name/scan_name/nifti_file)
+
+Configuration
+
+Multisite = True
+
+Sitepath = '/home/data/ABIDE/'
 
 Template = */ %s / * / %s / %s.nii.gz
 
