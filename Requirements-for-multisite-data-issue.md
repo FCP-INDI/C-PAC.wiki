@@ -8,10 +8,11 @@ Each subject with one session and one sub session for anat and rest
 ``site -> subjects -> session_1 -> anat_1 ->anat.nii.gz, Rest_1 ->rest.nii.gz``
 
 
-Multiple sub-sessions inside each session for every subject
+Multiple sub-sessions inside each session for every subject. For example multiple rest sub sessions inside every session.
 ``site -> subjects -> session_1 -> anat_1 ->anat.nni.gz, rest_1 ->rest.nii.gz, rest_2 -> rest2.nii.gz``
 
 Sessions before subjects. 
 ``site -> session_1 -> subjects -> anat-> anat.nii.gz, func-> rest.nii.gz , session_2 -> subjects -> anat-> anat.nii.gz, func-> rest.nii.gz, _session_3_ ->subjects -> anat-> anat.nii.gz, func-> rest.nii.gz``
+
 
 
