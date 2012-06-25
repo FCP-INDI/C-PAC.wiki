@@ -19,7 +19,7 @@ For a strcute
 site-> nyu-> sub01-> session_1->rest_1->rest.nii.gz
 (site_name/subject_name/session_name/scan_name/nifti_file)
 
-Template = */%s/*/%s/%s.nii.gz
+Template = */ %s / * / %s / %s.nii.gz
 Template_args = [subjects, scans, file]
 
 User should only provide the subject inclusion and exclusion list. Rest of the things should be figured out by the pipeline
