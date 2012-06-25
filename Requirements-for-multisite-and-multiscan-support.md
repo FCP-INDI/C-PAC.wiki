@@ -6,17 +6,21 @@ Currently CPAC is not capable of handling multiple scans for different sites. Th
 
 The ABIDE data has multiple scans inside each session for every subject.
 Example 
+
 ``site -> subjects -> session_1 -> anat_1 ->anat.nii.gz, rest_1 ->rest.nii.gz, rest_2 -> rest.nii.gz``
+
 These scans may vary from site to site. The CPAC should be able to handle that. 
 
 Modification required
-* Create an option for user should specify if the pipeline is going to run on multisite or not.
+* Create an option for user to specify if the pipeline is going to run on multisite or not.
 * For multisite user should provide the path to the multisite directory structure in configuration file.
-* A single template both for anatomical and fucntional files is required.
+* A single template, both for anatomical and functional files is required.
 
 Example
 
 For the following structure
+
+Multisite = True
 
 site-> nyu-> sub01-> session_1->rest_1->rest.nii.gz
 (site_name/subject_name/session_name/scan_name/nifti_file)
