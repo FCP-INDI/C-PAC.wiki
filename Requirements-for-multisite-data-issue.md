@@ -15,7 +15,9 @@ Modification required
 * A single template both for anatomical and fucntional files is required.
 
 Example
-For a strcute
+
+For the following structure
+
 site-> nyu-> sub01-> session_1->rest_1->rest.nii.gz
 (site_name/subject_name/session_name/scan_name/nifti_file)
 
