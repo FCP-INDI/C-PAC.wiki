@@ -2,7 +2,7 @@
 
 Currently CPAC is not capable of handling multiple scans for different sites. The requirement is to build a feature which enables CPAC to handle data organization with multiple rest scans specifically for ABIDE data organization.
 
-**Details**
+**Analysis**
 
 THE ABIDE data has multiple scans inside each session for every subject.
 Example 
@@ -25,8 +25,7 @@ Template = */ %s / * / %s / %s.nii.gz
 
 Template_args = [subjects, scans, file]
 
-User should only provide the subject inclusion and exclusion list. Rest of the things should be figured out by the pipeline
-itself
+User should only provide the subject inclusion and exclusion list. Rest of the arguments should be figured out by the pipeline on its own.
 
 
 
