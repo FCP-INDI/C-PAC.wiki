@@ -23,7 +23,7 @@ in a tuple and create a list of tupe for each unique path for that derivative. S
 
 * Changes in configuration file - no need to pass the Derivative Template and Derivative Argument List. As these will be created by the code itself. Derivative Arguments will be just the subject list in the user defined order.
 
-`dervTemplateList= [sublist]`
+`dervTemplateList= ['derivative', [sublist]]`
 
 * Separate out the group analysis workflow in a separate file. Also, create a sperate file for the datasource and datasink utility methods.
  
