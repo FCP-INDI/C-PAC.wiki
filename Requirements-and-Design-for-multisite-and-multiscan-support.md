@@ -42,22 +42,24 @@ Changes to Configuration file
 
 *Modification*
 
-Single Template and template Args/List for both anat and functional preprocessing
+No session list required
+
+Template and template Args/List for both anatomical and functional preprocessing
 
 `` template = */ %s / * / %s / %s.nii.gz ``
 
-`` templateArgs = [subjects, scans, file] ``
+`` anattemplateArgs = [subjects, scans, mprage] ``
+
+`` functemplateArgs = [subjects, scans, rest] ``
 
 *New Additions*
 
  Add the following options to the config file
 
-``multisite = True    # True, if you are running CPAC for multisite and False otherwise``
-
 ``dataPath = '/home/data/ABIDE/'  #path of the directory where data for all the sites is present``
 
 
-Note: User should only provide the subject inclusion and exclusion list. Rest of the arguments should be figured out by the pipeline on its own.
+Note: No change in the subject inclusion and exclusion list. Rest of the arguments should be figured out by the pipeline on its own.
 
 
 *High Level Design*
@@ -75,5 +77,4 @@ Provide this dictionary to the datasource. The datasource should iterate over an
 
 To recognize where a scan is functional or anatomical, check if the files are mprage.nii.gz/anat.niii.gz for anatomical scans and rest.nii.gz/func.nii.gz for functional scans
 
-
-
+Separate out the two datasource for anat and func in two different files.
