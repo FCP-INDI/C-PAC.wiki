@@ -1,8 +1,16 @@
+Concise Installation Guide for BEaST
+=========
+
+
+
+<center>Qingyang Li | congel@gmail.com</center>
+
+
 
 Introduction
 ----
 
-This concise guide is created to assist installation of 
+This concise guide is created to document the installation of BEaST on Rocky. It might be also useful to help people install BEaST.
 
 
 Resources about BEaST
@@ -23,7 +31,7 @@ wget http://packages.bic.mni.mcgill.ca/minc-toolkit/Debian/minc-toolkit-0.3.16-2
 sudo apt-get install libc6 libstdc++6 imagemagick perl freeglut3 libxcb1 libxdmcp6 libx11-6 libxext6 libxau6 libuuid1 libjpeg62 libexpat1 libtiff4
 sudo dpkg -i minc-toolkit-0.3.16-20121113-Ubuntu_10.04-x86_64.deb 
 source /opt/minc/minc-toolkit-config.sh 
-```  
+```
 
 __2.__ Install  NIfTI librarie 
 
@@ -79,8 +87,3 @@ wget http://packages.bic.mni.mcgill.ca/tgz/beast-library-1.1.tar.gz
 tar xzf beast-library-1.1.tar.gz
 sudo mv beast-library-1.1 /opt/minc/share/
 ```
-
-Author
------
-
-This documentation is created by Qingyang Li. Email: congel@gmail.com
