@@ -34,7 +34,7 @@ source /opt/minc/minc-toolkit-config.sh
 ```
 
 > NOTE 1: please add `source /opt/minc/minc-toolkit-config.sh` into your bathrc file so you don't have to do it everytime you need to run the toolkit.  
-> `echo "source /opt/minc/minc-toolkit-config.sh >> ~/.bashrc"; `  
+> `echo "source /opt/minc/minc-toolkit-config.sh" >> ~/.bashrc; `  
 > NOTE 2: The current version of MINC tool kit has a bug in one of it's scripts which is called `bestlinreg_s`, you need to fix the problem by changing line 30 of the bestlinreg_s script:  
 > `   trans       => qw/-est_translations/,`  
 > to:  
