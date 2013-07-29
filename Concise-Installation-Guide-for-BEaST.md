@@ -33,6 +33,13 @@ sudo dpkg -i minc-toolkit-0.3.16-20121113-Ubuntu_10.04-x86_64.deb
 source /opt/minc/minc-toolkit-config.sh 
 ```
 
+> NOTE 1: please add `source /opt/minc/minc-toolkit-config.sh` into your bathrc file so you don't have to do it everytime you need to run the toolkit.  
+> `echo "source /opt/minc/minc-toolkit-config.sh >> ~/.bashrc"; `  
+> NOTE 2: The current version of MINC tool kit has a bug in one of it's scripts which is called `bestlinreg_s`, you need to fix the problem by changing line 30 of the bestlinreg_s script:  
+> `   trans       => qw/-est_translations/,`  
+> to:  
+> `    trans       => [qw/-est_translations/],` 
+
 __2.__ Install  NIfTI librarie 
 
 `sudo apt-get install libnifti-dev`
