@@ -1,4 +1,3 @@
-
 Before running BEaST, you need to make sure 
 
 1. MINC Tool Kit is installed and can be called from command line ([see here](https://github.com/FCP-INDI/C-PAC/wiki/Concise-Installation-Guide-for-BEaST) for instructions);
@@ -7,7 +6,8 @@ Before running BEaST, you need to make sure
 4. The anatomical image that you want to do skull-stripping on.
 
 
-The following bash script is created to use BEaST to handle nifti file.
+See the following bash script.
+
 
 ```
 #!/usr/bin/env bash
@@ -54,14 +54,14 @@ then
   filename=$(basename $1)
   inputFile=$inputDir/$filename
 
-  extension="${filename##*.}"
-  if [ $extention == "gz"]; then
+extension="${filename##*.}"
+  if [ $extension == "gz" ]; then
     filename="${filename%.*}"
   fi
   filename="${filename%.*}"
   
   out=$inputDir/$filename
-  
+    
 else
   outputDir=$(dirname $2)
   if [ $outputDir == "." ]; then
