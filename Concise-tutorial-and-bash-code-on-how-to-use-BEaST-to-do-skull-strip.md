@@ -21,7 +21,6 @@ See the following bash script. I have tried about 40 T1 images with the script. 
 #  
 # The script requires AFNI, BEaST, MINC toolkit.
 
-
 MincPATH='/opt/minc'
 source $MincPATH/minc-toolkit-config.sh
 
@@ -54,14 +53,14 @@ then
   filename=$(basename $1)
   inputFile=$inputDir/$filename
 
-extension="${filename##*.}"
+  extension="${filename##*.}"
   if [ $extension == "gz" ]; then
     filename="${filename%.*}"
   fi
   filename="${filename%.*}"
   
   out=$inputDir/$filename
-    
+  
 else
   outputDir=$(dirname $2)
   if [ $outputDir == "." ]; then
@@ -75,11 +74,11 @@ else
 fi
 
 workingDir=`mktemp -d`
-echo " ++ working directory is $workdingDir"
+echo " ++ working directory is $workingDir"
 cd $workingDir
 3dcopy $inputFile head.nii
 nii2mnc head.nii head.mnc
-rm head.nii
+
 flist=head.mnc
 # Normalize the input
 beast_normalize head.mnc head_mni.mnc anat2mni.xfm -modeldir $MNItemplatePATH
@@ -87,7 +86,7 @@ flist="$flist head_mni.mnc anat2mni.xfm"
 
 # Run BEaST to do SkullStripping
 
-mincbeast -conf $MincLibPATH/default.1mm.conf $MincLibPATH head_mni.mnc brain_mask_mni.mnc
+mincbeast -fill -median -conf $MincLibPATH/default.1mm.conf $MincLibPATH head_mni.mnc brain_mask_mni.mnc
 flist="$flist brain_mask_mni.mnc"
 
 # Trasform brain mask to it's original space
@@ -96,9 +95,9 @@ flist="$flist brain_mask.mnc"
 
 # Convert image from MNC to NII format.
 
-mnc2nii brain_mask.mnc brain_mask_orig.nii
- 
-flist="$flist brain_mask_orig.nii"
+mnc2nii brain_mask.mnc brain_mask_tmp.nii
+3dresample -orient RPI -inset brain_mask_tmp.nii -prefix brain_mask_orig.nii
+flist="$flist rain_mask_tmp.nii brain_mask_orig.nii"
 
 # Generate and output brain image and brain mask
 3dcalc -a brain_mask_orig.nii -b head.nii -expr "a*b" -prefix head_brain.nii.gz
@@ -106,8 +105,12 @@ flist="$flist brain_mask_orig.nii"
 flist="$flist head_brain.nii"
 
 # out put files
-3dcopy brain_mask_orig.nii ${out}_brainmask.nii.gz
-3dcopy head_brain.nii.gz ${out}_brain.nii.gz
+
+# fix the AFNI won't overwrite problem.
+rm -rf ${out}_brainmask.nii.gz ${out}_brain.nii.gz
+
+3dcopy -inset brain_mask_orig.nii ${out}_brainmask.nii.gz
+3dcopy -orient RPI -inset head_brain.nii.gz ${out}_brain.nii.gz
 
 # delete all intermediate files
 #rm -rf $flist
