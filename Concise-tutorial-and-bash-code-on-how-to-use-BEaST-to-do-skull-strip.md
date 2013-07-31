@@ -6,7 +6,7 @@ Before running BEaST, you need to make sure
 4. The anatomical image that you want to do skull-stripping on.
 
 
-See the following bash script.
+See the following bash script. I have tried about 40 T1 images with the script. The typical run time for processing 1 data set is about an hour.
 
 
 ```
