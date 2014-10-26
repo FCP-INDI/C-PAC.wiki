@@ -21,6 +21,7 @@ See the following bash script. I have tried about 40 T1 images with the script. 
 #  
 # The script requires AFNI, BEaST, MINC toolkit.
 
+# initialize MINC toolkit, setting path to minc lib and Template images
 MincPATH='/opt/minc'
 source $MincPATH/minc-toolkit-config.sh
 
@@ -30,6 +31,7 @@ MNItemplatePATH='/home2/data/PublicProgram/Atlas/mni_icbm152_t1_tal_nlin_sym_09c
 
 cwd=`pwd`
 
+## how to call the script, arguments
 if [ $# -lt 1  ]
 then 
   echo " USAGE ::  "
@@ -43,6 +45,7 @@ then
   exit
 fi
 
+## deal with files in nii and nii.gz format (buggy, need to fix)
 if [ $# -eq 1 ]
 then
   inputDir=$(dirname $1)
@@ -73,6 +76,7 @@ else
   
 fi
 
+## change the format input file from nii to mnc
 workingDir=`mktemp -d`
 echo " ++ working directory is $workingDir"
 cd $workingDir
@@ -80,12 +84,11 @@ cd $workingDir
 nii2mnc head.nii head.mnc
 
 flist=head.mnc
-# Normalize the input
+## Normalize the input
 beast_normalize head.mnc head_mni.mnc anat2mni.xfm -modeldir $MNItemplatePATH
 flist="$flist head_mni.mnc anat2mni.xfm"
 
 # Run BEaST to do SkullStripping
-
 mincbeast -fill -median -conf $MincLibPATH/default.1mm.conf $MincLibPATH head_mni.mnc brain_mask_mni.mnc
 flist="$flist brain_mask_mni.mnc"
 
