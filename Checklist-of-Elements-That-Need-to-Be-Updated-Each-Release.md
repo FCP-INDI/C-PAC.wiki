@@ -15,3 +15,4 @@
 5. The in-app documentation must be updated.  Images must be ensured to be compatible with the latest version of libpng (see: https://github.com/spyder-ide/spyder/pull/2216 )
 6. The releases page must be have binaries uploaded to it (whose downloads will be tracked by the GitHub API.
 7. The download links on the FCP-INDI website must be updated.
+8. The C-PAC benchmark must be re-run and download links updated.
