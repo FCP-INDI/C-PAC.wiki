@@ -12,7 +12,7 @@
  * Update AMI code in cloud documentation (for Starcluster cluster definition).
  * Create two AMIs for AWS.  Make one AMI public (for Starcluster) and another AMI that will be private (for Amazon Marketplace).  For the Amazon Marketplace AMI, navigate to https://aws.amazon.com/marketplace/management/manage-products and share the AMI.  Then, navigate to https://aws.amazon.com/marketplace/management/product-load/, download the product load form, fill it out, and re-upload it.
  * Check to make sure that only one set of Python dependencies exists (Neurodebian installs packages to /usr/lib/python2.7/dist-packages, while pip/setup.py install to /usr/local/lib/python2.7/dist-packages).
- * Make sure that new dependencies are added (memory_profiler and ps_util for 0.4.0)
+ * Make sure that new dependencies are added (memory_profiler and ps_util for 0.4.0, gcc needs to be updated to to avoid Cython error)
 4. The documentation must be merged from `dev` to `master`.
 5. The in-app documentation must be updated.  Images must be ensured to be compatible with the latest version of libpng (see: https://github.com/spyder-ide/spyder/pull/2216 )
 6. The releases page must be have binaries uploaded to it (whose downloads will be tracked by the GitHub API.
