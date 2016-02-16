@@ -14,6 +14,7 @@
  * Check to make sure that only one set of Python dependencies exists (Neurodebian installs packages to /usr/lib/python2.7/dist-packages, while pip/setup.py install to /usr/local/lib/python2.7/dist-packages).
  * Make sure that new dependencies are added (memory_profiler and ps_util for 0.4.0, gcc needs to be updated to to avoid Cython error)
  * Make sure that AMI is public.
+ * Now semi-automated.  Spin up base AMI and log in as root using 'sudo -i'.  cpac_provision.sh will be pulled from CPAC-config repo and run.
 4. The documentation must be merged from `dev` to `master`.
 5. The in-app documentation must be updated.  Images must be ensured to be compatible with the latest version of libpng (see: https://github.com/spyder-ide/spyder/pull/2216 )
 6. The releases page must be have binaries uploaded to it (whose downloads will be tracked by the GitHub API.
