@@ -12,7 +12,7 @@
  * Update AMI code in cloud documentation (for Starcluster cluster definition).
  * Create two AMIs for AWS.  Make one AMI public (for Starcluster) and another AMI that will be private (for Amazon Marketplace).  For the Amazon Marketplace AMI, navigate to https://aws.amazon.com/marketplace/management/manage-products and share the AMI.  Then, navigate to https://aws.amazon.com/marketplace/management/product-load/, download the product load form, fill it out, and re-upload it.
  * Check to make sure that only one set of Python dependencies exists (Neurodebian installs packages to /usr/lib/python2.7/dist-packages, while pip/setup.py install to /usr/local/lib/python2.7/dist-packages).
- * Make sure that new dependencies are added (memory_profiler and ps_util for 0.4.0, gcc needs to be updated to to avoid Cython error)
+ * Make sure that new dependencies are added (memory_profiler and ps_util for 0.4.0, gcc needs to be updated to to avoid Cython error; xvfb needs to be installed)
  * Make sure that AMI is public.
  * Now semi-automated.  Spin up base AMI and log in as root using 'sudo -i'.  cpac_provision.sh will be pulled from CPAC-config repo and run.
 4. The documentation must be merged from `dev` to `master`.
