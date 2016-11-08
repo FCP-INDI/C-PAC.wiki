@@ -5,8 +5,8 @@ Before a new release can occur it must:
  * Set working directory to '/tdata/CPAC/v`version number with no periods`/working/benchmark.
  * Set crash directory to '/tdata/CPAC/v`version number with no periods`/crash/benchmark.
  * Set logs directory to '/tdata/CPAC/v`version number with no periods`/logs/benchmark.
-* Unit tests must all pass
-*[GUI testing](https://github.com/FCP-INDI/C-PAC/wiki/Protocol-for-Testing-the-GUI) must be finished with no failures.
+* Unit tests must all pass.
+* [GUI testing](https://github.com/FCP-INDI/C-PAC/wiki/Protocol-for-Testing-the-GUI) must be finished with no failures.
 * C-PAC must be run on novel datasets to determine if any anomalies occur with non-benchmark data:
  * Perform a run on:
   * [Rhyme Judgement](https://openfmri.org/dataset/ds000003/)
