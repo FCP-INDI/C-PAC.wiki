@@ -1,3 +1,7 @@
+
+## 1.0.0
+***
+
 To be added to installation instructions:
 
 # System Dependencies:
