@@ -20,3 +20,4 @@ Before a new release can occur it must:
   * Working directory : '/tdata/CPAC/v`version number with no periods`/working/`dataset name`.
   * Crash directory : '/tdata/CPAC/v`version number with no periods`/crash/`dataset name`.
   * Logs directory : '/tdata/CPAC/v`version number with no periods`/logs/`dataset name`.
+* All issues in the tracker must be iterated through and tested to ensure that they have been fixed.
