@@ -6,7 +6,8 @@ Before a new release can occur it must:
  * Set crash directory to '/tdata/CPAC/v`version number with no periods`/crash/benchmark.
  * Set logs directory to '/tdata/CPAC/v`version number with no periods`/logs/benchmark.
  * Save the results for the last regression test for use in the benchmark package.
- * Question: Could we run this in Docker using a modified Dockerfile for the C-PAC BIDS app?
+ * Question: Could we run this in Docker using a modified Dockerfile for the C-PAC BIDS app?'
+ * Question: What will be our retention policy for benchmark dataset outputs?  How long do we want to keep outputs from failed runs (up until the bug is fixed? longer in case a fix doesn't work as expected later on?)  How long do we want to keep the outputs from previous versions of C-PAC on the test server?
 * Unit tests must all pass.
 * [GUI testing](https://github.com/FCP-INDI/C-PAC/wiki/Protocol-for-Testing-the-GUI) must be finished with no failures.
 * C-PAC must be run on novel datasets to determine if any anomalies occur with non-benchmark data:
