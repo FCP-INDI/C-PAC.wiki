@@ -7,6 +7,7 @@ Before a new release can occur:
  * Set crash directory to '/tdata/CPAC/v`version number with no periods`/crash/benchmark.
  * Set logs directory to '/tdata/CPAC/v`version number with no periods`/logs/benchmark.
  * Save the results for the last regression test for use in the benchmark package.
+ * Group analysis is part of regression test.
  * Question: Could we run this in Docker using a modified Dockerfile for the C-PAC BIDS app?'
  * Retention : Max 2 datasets.
  * Platforms:
@@ -16,7 +17,7 @@ Before a new release can occur:
   * OS X
  * Particular features to test:
   * Resource allocation
-* C-PAC must be run on novel datasets to determine if any anomalies occur with non-benchmark data:
+* C-PAC must be run on novel datasets to determine if any anomalies occur with non-benchmark data (small runs):
  * Perform a run on:
   * [Rhyme Judgement](https://openfmri.org/dataset/ds000003/)
   * [Serial Scanning](http://fcon_1000.projects.nitrc.org/indi/hbn_ssi/)
@@ -27,6 +28,10 @@ Before a new release can occur:
   * Crash directory : '/tdata/CPAC/v`version number with no periods`/crash/`dataset name`.
   * Logs directory : '/tdata/CPAC/v`version number with no periods`/logs/`dataset name`.
 * [GUI testing](https://github.com/FCP-INDI/C-PAC/wiki/Protocol-for-Testing-the-GUI) must be finished with no failures.
+  * Subject list builder
+  * Pipeline configuration (individual-level)
+  * Group analysis
+  * Tool tips and config comments - make sure they are current
 * All issues in the tracker must be iterated through and tested to ensure that they have been fixed.
 * Perform a fresh installation.
  * Platforms:
