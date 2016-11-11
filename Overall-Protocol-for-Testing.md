@@ -8,7 +8,7 @@ Before a new release can occur:
  * Set logs directory to '/tdata/CPAC/v`version number with no periods`/logs/benchmark.
  * Save the results for the last regression test for use in the benchmark package.
  * Question: Could we run this in Docker using a modified Dockerfile for the C-PAC BIDS app?'
- * Question: What will be our retention policy for benchmark dataset outputs?  How long do we want to keep outputs from failed runs (up until the bug is fixed? longer in case a fix doesn't work as expected later on?)  How long do we want to keep the outputs from previous versions of C-PAC on the test server?
+ * Retention : Max 2 datasets.
  * Platforms:
   * AWS : Perform a run on a freshly-formed AMI that tests the AWS functions (i.e., uses data stored in S3 for a participant list, puts data into S3 for outputs).
   * CentOS
