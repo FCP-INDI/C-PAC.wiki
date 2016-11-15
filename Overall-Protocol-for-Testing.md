@@ -29,6 +29,7 @@ This document outlines the testing process for before a new release of C-PAC can
  * Resource allocation
  * Correlations are run on all of the above.
 * A script kicks off the regression test run and runs correlations automatically, tarring the results and sending them via e-mail when then the run is complete.
+* If all is well and we are ready to release, the output directory should be uploaded to AWS as the canonical benchmark results.
 
 # Installation Testing
 * Perform a fresh installation on several platforms using the install script.
@@ -66,4 +67,4 @@ This document outlines the testing process for before a new release of C-PAC can
  * Working directory : '/tdata/CPAC/`platform`/v`version number with no periods`/working/`dataset name`.
  * Crash directory : '/tdata/CPAC/`platform`/v`version number with no periods`/crash/`dataset name`.
  * Logs directory : '/tdata/CPAC/`platform`/v`version number with no periods`/logs/`dataset name`.
-* When these tests are run crash files and logs will be aggregated and examined before the final release.  If anything needs to be fixed, regression testing will be re-run with after C-PAC has been patched and the pipeline that produced the crash will be re-run. 
+* When these tests are run crash files and logs will be aggregated and examined before the final release.  If anything needs to be fixed, regression testing will be re-run after C-PAC has been patched and the pipeline that produced the crash will be re-run. 
