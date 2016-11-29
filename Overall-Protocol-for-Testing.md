@@ -33,6 +33,7 @@ This document outlines the testing process for before a new release of C-PAC can
 
 # Installation Testing
 * Perform a fresh installation on several platforms using the install script.
+* This step is combined with the small-scale tests.  Small-scale tests cannot run within a container/on a platform unless the installation script works first.
 * Platforms:
  1. CentOS 5 (Docker) - EOL : 2017-03-31
  2. CentOS 6 (Docker) - EOL : 2020-11-30
@@ -43,6 +44,7 @@ This document outlines the testing process for before a new release of C-PAC can
  7. Ubuntu 16.10 (Docker) - EOL : 2017-07
  8. OS X (10.6 is available on the C-PAC Mac)
  9. Individual developer/tester laptops
+* For platforms that are run within Docker containers, switch to interactive mode after a failure and troubleshoot from within there, making changes to the cloned development branch repository within the container and pushing back to Github when the issues are resolved.
 
 # Small Batch Testing
 * Smaller scale tests of two participant sub-datasets are run on a variety of datasets / platforms.  This is to ensure that runs execute successfully under diverse scenarios.
