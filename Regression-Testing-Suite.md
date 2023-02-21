@@ -3,4 +3,5 @@
 
 **In Progress**
 - HTML report/dashboard for regression test results, listing sub-optimal correlations
-- GitHub Actions integration for automated regression test runs 
+- GitHub Actions integration for automated regression test runs
+- Nipype pipeline graph comparison for quicker comparisons
