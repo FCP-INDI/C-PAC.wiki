@@ -1,6 +1,6 @@
 **2023+ Additions**
 
-* [Regression Testing Suite](https://github.com/FCP-INDI/C-PAC/wiki/Regression-Testing-Suite)
+* [Dev Info: Regression Testing Suite](https://github.com/FCP-INDI/C-PAC/wiki/Dev-Info:-Regression-Testing-Suite)
 
 ***
 
