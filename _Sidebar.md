@@ -1,7 +1,13 @@
 **2023+ Additions**
 
+
 * Developer Info
   * [Regression Testing Suite](https://github.com/FCP-INDI/C-PAC/wiki/Regression-Testing-Suite)
+
+***
+
+* [Developers' Logbook](https://github.com/FCP-INDI/C-PAC/wiki/Developers'-Logbook)
+
 
 ***
 
