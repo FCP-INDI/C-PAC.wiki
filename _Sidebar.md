@@ -7,6 +7,7 @@
 ***
 
 * Developers' Logbook
+  * [Week of 5.15.23 - 5.19.23](https://github.com/FCP-INDI/C-PAC/wiki/Week-of-5.15.23-to-5.19.23)
   * [Week of 5.8.23 - 5.12.23](https://github.com/FCP-INDI/C-PAC/wiki/Week-of-5.8.23-to-5.12.23)
 
 
