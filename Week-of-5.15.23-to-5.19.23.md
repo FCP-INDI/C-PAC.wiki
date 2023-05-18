@@ -1,3 +1,6 @@
+- Freesurfer ingress + ABCD pipeline flow overhaul.
+  - Testing the `CPAC:abcd-prep` preconfig > Freesurfer Recon-All > `CPAC:abcd-options` preconfig workflow succeeded in the hands of a test user, and the data processing ran smoothly.
+  - Currently, we are assessing a poor-quality template-space BOLD mask resulting from one of these runs. It appears possible something is going awry in or around the [native-space T1w brain mask warp to T1w template](https://github.com/FCP-INDI/C-PAC/blob/12c4f74a3cfeb544239e34301853b90b34d7edc1/CPAC/registration/registration.py#L2590-L2593) in the `overwrite_transform_anat_to_template` nodeblock.
 - fmriprep ingress.
   - An existing function for BIDS sidecar JSON meta-data ingress was adapted to pull the TR information of ingressed BOLD data.
   - Decision was made to create a dedicated config entry for the template-space mask, to decouple the FSL-AFNI template entry from template-space nuisance regression.
