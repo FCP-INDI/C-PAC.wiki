@@ -15,3 +15,13 @@
   - Currently on hold:
     - Functional data ingress iterables solution.
     - Storing `space-*` and `resolution-*` BIDS tags parsed from the already-preprocessed ingressed data, storing them in the meta-data, and re-applying to the final outputs as appropriate.
+- fmriprep BOLD mask mapping
+  - Traced the anatomical and functional working directories to identify the discrepancy between the CPAC run and the fmriprep run. 
+  - The bold to template mask creation step from CPAC and friprep was identified to be similar. 
+     - From fmriprep:
+          `antsApplyTransforms --default-value 0 --float 0 --input /outputs/working/pipeline_default-fmriprep_fs-off_be-bet_seg-ants_despike-off_nightly/cpac_sub-PA048_ses-V3W3/_scan_ovalfamily/combine_masks_112/ref_bold_corrected_brain_mask_maths.nii.gz --interpolation MultiLabel --output ref_bold_corrected_brain_mask_maths_trans.nii.gz --reference-image /outputs/working/pipeline_default-fmriprep_fs-off_be-bet_seg-ants_despike-off_nightly/cpac_sub-PA048_ses-V3W3/resampled_T1w-brain-template-funcreg/T1w-brain-template-funcreg/tpl-MNI152NLin2009cAsym_res-02_T1w_reference_resample.nii.gz --transform /outputs/working/pipeline_default-fmriprep_fs-off_be-bet_seg-ants_despike-off_nightly/cpac_sub-PA048_ses-V3W3/ANTS_T1_to_template_58/write_composite_xfm/from-T1w_to-template_mode-image_xfm.nii.gz --transform /outputs/working/pipeline_default-fmriprep_fs-off_be-bet_seg-ants_despike-off_nightly/cpac_sub-PA048_ses-V3W3/_scan_ovalfamily/convert_bbr2itk_200/affine.txt`
+
+     -From CPAC:
+       `antsApplyTransforms --default-value 0 --float 0 --input /outputs/working/pipeline_default-fmriprep_fs-off_be-bet_seg-ants_despike-off_nightly/cpac_sub-PA048_ses-V3W3/_scan_ovalfamily/combine_masks_112/ref_bold_corrected_brain_mask_maths.nii.gz --interpolation MultiLabel --output ref_bold_corrected_brain_mask_maths_trans.nii.gz --reference-image /outputs/working/pipeline_default-fmriprep_fs-off_be-bet_seg-ants_despike-off_nightly/cpac_sub-PA048_ses-V3W3/resampled_T1w-brain-template-funcreg/T1w-brain-template-funcreg/tpl-MNI152NLin2009cAsym_res-02_T1w_reference_resample.nii.gz --transform /outputs/working/pipeline_default-fmriprep_fs-off_be-bet_seg-ants_despike-off_nightly/cpac_sub-PA048_ses-V3W3/ANTS_T1_to_template_58/write_composite_xfm/from-T1w_to-template_mode-image_xfm.nii.gz --transform /outputs/working/pipeline_default-fmriprep_fs-off_be-bet_seg-ants_despike-off_nightly/cpac_sub-PA048_ses-V3W3/_scan_ovalfamily/convert_bbr2itk_200/affine.txt`
+
+The discrepancy between the two masks might be arising from the composite transforms created by the pipelines. 
