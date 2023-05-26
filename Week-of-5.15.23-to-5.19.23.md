@@ -9,12 +9,12 @@
     - A change to the pipeline config taking in a list of column names for custom/ingressed regressor files.
     - A function node that checks that these column names actually exist in the regressors/confounds file.
     - Reading in the selected columns and re-writing out a new smaller confounds file for use with AFNI 3dTproject.
-- Automation Testing: Correlation script was integrated to the regression test lite. 
-    - Testing the workflow for any crashes, but currently have only integrated the `default` pipeline for calculating correlations.
-- Upgrade Dependencies: PR for branch `upgrade/python` is being reviewed and testing on ACCESS. One problem is that the branch container does not run using singularity. Currently reviewing what changes may have caused it to not run using singularity. 
   - Currently on hold:
     - Functional data ingress iterables solution.
     - Storing `space-*` and `resolution-*` BIDS tags parsed from the already-preprocessed ingressed data, storing them in the meta-data, and re-applying to the final outputs as appropriate.
+- Automation Testing: Correlation script was integrated to the regression test lite. 
+    - Testing the workflow for any crashes, but currently have only integrated the `default` pipeline for calculating correlations.
+- Upgrade Dependencies: PR for branch `upgrade/python` is being reviewed and testing on ACCESS. One problem is that the branch container does not run using singularity. Currently reviewing what changes may have caused it to not run using singularity. 
 - fmriprep BOLD mask mapping
   - Traced the anatomical and functional working directories to identify the discrepancy between the CPAC run and the fmriprep run. 
   - The bold to template mask creation step from CPAC and friprep was identified to be similar. 
