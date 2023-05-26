@@ -1,3 +1,6 @@
+- v1.8.5 Release.
+  - The `v1.8.5` [release tag](https://github.com/FCP-INDI/C-PAC/releases/tag/v1.8.5) was set.
+  - In-progress: the processing of the PR backlog for features and additions slated for version 1.8.6.
 - fmriprep ingress.
   - The fmriprep `desc-confounds_timeseries` TSV ingress functionality now includes:
     - The ability to select which columns to include in your nuisance regression model in the C-PAC pipeline configuration file.
