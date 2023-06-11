@@ -1,0 +1,10 @@
+- Modifying the data configuration YAML generator to easily add Freesurfer output directories.
+  - Originally, the new addition of the Freesurfer directory field in the data config (for ingress into C-PAC) was done manually. The data config generator still needed to be updated to make this seamless at a larger scale. This is now being implemented.
+- Reviewing the `upgrade/python` [PR](https://github.com/FCP-INDI/C-PAC/pull/1916) and addressing issues.
+  - Currently addressing [this error](https://github.com/FCP-INDI/C-PAC/pull/1916#issuecomment-1579286459).
+- The motion parameters BIDS refactor [PR](https://github.com/FCP-INDI/C-PAC/pull/1624).
+  - This branch has been updated to the latest `develop` branch.
+  - The branch was re-tested because the update involved a large amount of commits.
+- fmriprep ingress.
+  - Ingressing fmriprep outputs into the C-PAC resource pool and running nuisance denoising plus template-space derivatives now works (for single-scan data configs).
+  - Getting the multi-scan iterables to work is the next and final part of the project.
